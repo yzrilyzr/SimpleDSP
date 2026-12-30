@@ -1,7 +1,7 @@
-﻿//#include "FFTConvolve.h"
+﻿// #include "FFTConvolve.h"
 //
 //
-//namespace yzrilyzr_dsp{
+// namespace yzrilyzr_dsp{
 //	FFTConvolve::~FFTConvolve(){
 //		delete buffer;
 //		FFT::deleteComplexArray(input, length);
@@ -28,22 +28,22 @@
 //	void FFTConvolve::reset(){
 //		buffer->fill(0);
 //	}
-//	DSP *FFTConvolve::cloneDSP(){
+//	DSP *FFTConvolve::newInstance(){
 //		return new FFTConvolve(convolver, length);
 //	}
 //	void FFTConvolve::setConvolve(Complex **convolver){
 //		this->convolver=convolver;
 //	}
-//}
-//#ifdef USEJNI
-//#include "FFTConvolve_JNI.h"
-//using namespace yzrilyzr_dsp;
-//JNIEXPORT jlong JNICALL Java_yzrilyzr_dsp_FFTConvolve_constructor(JNIEnv*, jobject, jlong convolver, jint length) {
+// }
+// #ifdef USEJNI
+// #include "FFTConvolve_JNI.h"
+// using namespace yzrilyzr_dsp;
+// JNIEXPORT jlong JNICALL Java_yzrilyzr_dsp_FFTConvolve_constructor(JNIEnv*, jobject, jlong convolver, jint length) {
 //	FFTConvolve* ptr = new FFTConvolve(reinterpret_cast<Complex**>(convolver), length);
 //	return reinterpret_cast<jlong>(ptr);
-//}
-//JNIEXPORT void JNICALL Java_yzrilyzr_dsp_FFTConvolve_setConvolve(JNIEnv*, jobject, jlong ptr1, jlong convolver) {
+// }
+// JNIEXPORT void JNICALL Java_yzrilyzr_dsp_FFTConvolve_setConvolve(JNIEnv*, jobject, jlong ptr1, jlong convolver) {
 //	FFTConvolve* ptr = reinterpret_cast<FFTConvolve*>(ptr1);
 //	ptr->setConvolve(reinterpret_cast<Complex**>(convolver));
-//}
-//#endif
+// }
+// #endif

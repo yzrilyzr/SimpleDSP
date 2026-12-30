@@ -1,8 +1,9 @@
 #include "AmpAdd.h"
+
 #include "lang/StringFormat.hpp"
+
 using namespace yzrilyzr_lang;
-namespace yzrilyzr_dsp{
-	String AmpAdd::toString()const{
-		return StringFormat::object2string("AmpAdd");
-	}
-}
+using namespace yzrilyzr_util;
+using namespace yzrilyzr_dsp;
+
+String AmpAdd::toString() const { return StringFormat::object2string("AmpAdd"); }
